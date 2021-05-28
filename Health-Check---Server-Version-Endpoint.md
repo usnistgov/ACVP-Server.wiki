@@ -21,6 +21,8 @@ GET https://acvts.nist.gov/health
 
 ## Response
 
+An example response, additional health checks ***MAY*** be added in the future.
+
 ```json
 {
     "status": "Healthy",
