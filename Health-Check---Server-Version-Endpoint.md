@@ -44,7 +44,7 @@ GET https://acvts.nist.gov/health
 
 ### Response Details
 
-* `status` - overall server status based on the "least healthy" individual health check contained within the array of `details` objects.
+* `status` - overall server status based on the "least healthy" individual health check contained within the array of `details` objects.  Valid values for this status include Healthy, Degraded, and Unhealthy (from "most healthy" to "least healthy").
 * `serverVersion` - the currently deployed server version present on the environment, should reflect change notes present from the [ACVP Server releases](https://github.com/usnistgov/ACVP-Server/releases).
 * `details` - health checks that make up the ACVP Server health.  The actual health checks may change over time, though they *MAY* contain the following properties:
   * `key` - the identifier for the health check
