@@ -2,7 +2,7 @@
 
 The goal for this wiki is to provide an area for describing endpoints, FAQs, etc as it relates to the ACVP Server implementation.
 
-Protocol specific documentation can be found at the [ACVP protocol repository](https://github.com/usnistgov/ACVP) or [ACVP protocol wiki](https://github.com/usnistgov/ACVP-Server/wiki/Home/).
+Protocol specific documentation can be found at the [ACVP protocol repository](https://github.com/usnistgov/ACVP) or [ACVP protocol wiki](https://github.com/usnistgov/ACVP/wiki).
 
 ## ACVP Server endpoint documentation
 
