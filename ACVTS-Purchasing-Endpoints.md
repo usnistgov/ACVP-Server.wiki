@@ -16,8 +16,8 @@ Returns a listing of all current valid options for purchasing vector sets.
 
 ### 1.1 Response
 
-```
-{
+```json
+[
     {
         "acvVersion": "1.0"
     },
@@ -43,7 +43,7 @@ Returns a listing of all current valid options for purchasing vector sets.
             },
         ]
     }
-}
+]
 ```
 
 ## 2. Purchase
@@ -58,8 +58,8 @@ Initiates a purchase of vector sets. Multiple purchase options, and multiples of
 
 ### 2.1 Request
 
-```
-{
+```json
+[
     {
         "acvVersion": "1.0"
     },
@@ -75,20 +75,20 @@ Initiates a purchase of vector sets. Multiple purchase options, and multiples of
             }
         ]
     }
-}
+]
 ```
 
 ### 2.2 Response
 
-```
-{
+```json
+[
     {
         "acvVersion": "1.0"
     },
     {
         "message": "Purchase initiated"
     }
-}
+]
 ```
 
 ## 3. Available Vector Sets
@@ -101,13 +101,13 @@ Returns how many vector sets your lab has for use based on purchases for which p
 
 ### 3.1 Response
 
-```
-{
+```json
+[
     {
         "acvVersion": "1.0"
     },
     {
         "available": "100"
     }
-}
+]
 ```
