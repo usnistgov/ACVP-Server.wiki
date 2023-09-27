@@ -54,7 +54,7 @@ Purchasing a vector set is a multi-phase operation. Only one request to the API 
 POST /purchase
 ```
 
-Initiates a purchase of vector sets. Multiple purchase options, and multiples of each, may be included in a single purchase in order to provide the desired total number of vector sets. If an unlimited option is included the quantity must be one, and there may be no other items included in the purchase.
+Initiates a purchase of vector sets. Multiple purchase options, and multiples of each, may be included in a single purchase in order to provide the desired total number of vector sets. If an unlimited option is included the quantity must be one, and there may be no other items included in the purchase. An optional purchase number can be included in the JSON. This will be included on the invoice from NIST for the purchase. This field is a string with a maximum of 32 characters. 
 
 ### 2.1 Request
 
@@ -64,6 +64,7 @@ Initiates a purchase of vector sets. Multiple purchase options, and multiples of
         "acvVersion": "1.0"
     },
     {
+        "purchaseOrderNumber": "1234567"
         "items": [
             { 
                 "purchaseOptionUrl": "/acvp/v1/purchase/options/2",
