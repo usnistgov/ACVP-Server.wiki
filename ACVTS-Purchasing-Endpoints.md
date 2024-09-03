@@ -1,6 +1,6 @@
 # ACVTS Purchasing Endpoints
 
-This document outlines the various endpoints around purchasing and tracking vector set usage. These endpoints are available on both Demo and Prod, but some underlying actions will only be triggered on Prod. Purchasing vector sets is not available on Demo. Starting October 1, 2020, all Production users are *REQUIRED* to purchase before use. A grace period starting October 1, 2020 until 11:59pm EDT November 30, 2020 allows users in Production to use vector sets before purchasing before the grace period expires. 
+This document outlines the various endpoints around purchasing and tracking vector set usage. These endpoints are available on both Demo and Prod, but some underlying actions will only be triggered on Prod. Purchasing vector sets is not available on Demo. Starting October 1, 2020, all Production users are *REQUIRED* to purchase before use.  
 
 Purchases are made by an accredited 17ACVT lab with a signed CRADA for the current FY. All users in Production belong to a lab. The lab is the entity that owns any purchased vector sets. All users that belong to the lab share the same pool of available vector sets. 
 
