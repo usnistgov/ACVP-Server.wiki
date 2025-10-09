@@ -12,7 +12,7 @@ The following endpoint and response outline the options available for purchase. 
 GET /purchase/options
 ```
 
-Returns a listing of all current valid options for purchasing vector sets.
+Returns a listing of all current valid options for purchasing vector sets. Note prices may be updated year to year. An announcement will be made to the CAVP labs when this occurs. 
 
 ### 1.1 Response
 
